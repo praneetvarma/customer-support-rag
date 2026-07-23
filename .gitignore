@@ -1,10 +1,16 @@
+# Backend
 backend/.env
 backend/venv/
 backend/__pycache__/
 backend/uploads/
 backend/chroma_db/
 
+# Frontend
 frontend/node_modules/
 frontend/dist/
 
+# Zip files
 backend.zip
+
+# Python
+*.pyc
